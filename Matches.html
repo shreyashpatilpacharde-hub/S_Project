@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matches | Maharashtra Cricket Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; background: #0f1a0f; color: #fff; }
+    a { text-decoration: none; color: inherit; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+    nav { position: sticky; top: 0; background: rgba(255,255,255,.97); box-shadow: 0 1px 12px rgba(21,128,61,0.08); z-index: 100; color: #111827; }
+    .nav-inner { height: 68px; display: flex; align-items: center; justify-content: space-between; }
+    .nav-links { display: flex; gap: 4px; flex-wrap: wrap; }
+    .nav-links a { padding: 8px 16px; border-radius: 8px; color: #374151; font-size: .875rem; font-weight: 500; }
+    .nav-links a:hover, .nav-links a.active { color: #15803d; background: #f0fdf4; }
+    .nav-cta { padding: 10px 22px; border-radius: 999px; background: #15803d; color: #fff; font-size: .875rem; font-weight: 600; }
+    .hero { padding: 5rem 1.5rem 4rem; background: linear-gradient(rgba(0,0,0,.7), rgba(5,46,22,.78)), url('https://images.unsplash.com/photo-1750716413756-b66624b64ce4?w=1600&h=900&fit=crop&auto=format') center/cover no-repeat; text-align: center; }
+    .hero h1 { font-family: 'Oswald', sans-serif; font-size: clamp(2.5rem, 6vw, 4.5rem); margin-bottom: 1rem; }
+    .hero p { max-width: 760px; margin: 0 auto; line-height: 1.7; color: rgba(229,231,235,.95); }
+    section { padding: 5rem 0; }
+    .section-title { text-align: center; margin-bottom: 3rem; }
+    .section-title h2 { font-family: 'Oswald', sans-serif; font-size: clamp(2rem, 4vw, 3rem); margin-bottom: .75rem; }
+    .divider { width: 80px; height: 4px; background: #4ade80; margin: 0 auto 1rem; border-radius: 2px; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+    .card { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12); border-radius: 20px; padding: 1.25rem; }
+    .date { font-family: 'Oswald', sans-serif; color: #4ade80; font-size: 1.25rem; margin-bottom: .4rem; }
+    .teams { font-weight: 700; font-size: 1.05rem; margin-bottom: .4rem; }
+    .meta { color: rgba(187,247,208,.7); line-height: 1.6; font-size: .92rem; }
+    footer { background: #052e16; color: #fff; padding: 2rem 0 1.5rem; margin-top: 2rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .footer-inner a { color: #86efac; }
+    @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } .nav-links { display: none; } }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <strong>Maharashtra Cricket Academy</strong>
+      <div class="nav-links">
+        <a href="Index.html">Home</a>
+        <a href="Training.html">Training</a>
+        <a href="Matches.html" class="active">Matches</a>
+        <a href="About.html">About Us</a>
+        <a href="Testimonials.html">Testimonials</a>
+        <a href="Contact.html" class="nav-cta">Contact</a>
+      </div>
+    </div>
+  </nav>
+  <header class="hero">
+    <h1>Upcoming Matches</h1>
+    <p>Fixtures and competitive opportunities for academy teams across the season.</p>
+  </header>
+  <section>
+    <div class="container">
+      <div class="section-title">
+        <h2>Match Schedule</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="grid">
+        <article class="card"><div class="date">28 Jun 2026</div><div class="teams">MCA U-19 vs Pune Warriors U-19</div><div class="meta">Inter-Academy • Wankhede Training Ground, Mumbai • 9:00 AM</div></article>
+        <article class="card"><div class="date">5 Jul 2026</div><div class="teams">MCA Elite XI vs Nashik Cricket Club</div><div class="meta">Friendly • D.Y. Patil Stadium, Navi Mumbai • 7:00 AM</div></article>
+        <article class="card"><div class="date">12 Jul 2026</div><div class="teams">MCA Juniors vs Aurangabad Youth</div><div class="meta">District Cup • MCA Practice Nets, Pune • 8:30 AM</div></article>
+        <article class="card"><div class="date">19 Jul 2026</div><div class="teams">MCA Weekend XI vs Nagpur Strikers</div><div class="meta">Friendly • Maharashtra Cricket Ground • 6:30 AM</div></article>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="container footer-inner"><div>© 2026 Maharashtra Cricket Academy</div><div><a href="Index.html">Back to Home</a></div></div>
+  </footer>
+</body>
+</html>

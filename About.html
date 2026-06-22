@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Maharashtra Cricket Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; background: #fff; color: #111827; }
+    a { text-decoration: none; color: inherit; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+    nav { position: sticky; top: 0; background: rgba(255,255,255,.97); box-shadow: 0 1px 12px rgba(21,128,61,0.08); z-index: 100; }
+    .nav-inner { height: 68px; display: flex; align-items: center; justify-content: space-between; }
+    .nav-links { display: flex; gap: 4px; flex-wrap: wrap; }
+    .nav-links a { padding: 8px 16px; border-radius: 8px; color: #374151; font-size: .875rem; font-weight: 500; }
+    .nav-links a:hover, .nav-links a.active { color: #15803d; background: #f0fdf4; }
+    .nav-cta { padding: 10px 22px; border-radius: 999px; background: #15803d; color: #fff; font-size: .875rem; font-weight: 600; }
+    .hero { padding: 5rem 1.5rem 4rem; background: linear-gradient(rgba(17,24,39,.72), rgba(17,24,39,.72)), url('https://images.unsplash.com/photo-1750716413756-b66624b64ce4?w=1600&h=900&fit=crop&auto=format') center/cover no-repeat; color: #fff; text-align: center; }
+    .hero h1 { font-family: 'Oswald', sans-serif; font-size: clamp(2.5rem, 6vw, 4.5rem); margin-bottom: 1rem; }
+    .hero p { max-width: 760px; margin: 0 auto; line-height: 1.7; color: rgba(229,231,235,.95); }
+    section { padding: 5rem 0; }
+    .section-title { text-align: center; margin-bottom: 2.5rem; }
+    .section-title h2 { font-family: 'Oswald', sans-serif; font-size: clamp(2rem, 4vw, 3rem); margin-bottom: .75rem; }
+    .divider { width: 80px; height: 4px; background: #15803d; margin: 0 auto 1rem; border-radius: 2px; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+    .about-copy h3 { font-size: 1.6rem; margin-bottom: 1rem; }
+    .about-copy p { color: #4b5563; line-height: 1.7; margin-bottom: 1.2rem; }
+    .points { display: grid; gap: 1rem; }
+    .point { display: flex; gap: 1rem; align-items: flex-start; padding: 1rem; border: 1px solid #e5e7eb; border-radius: 12px; }
+    .point i { width: 24px; height: 24px; color: #15803d; flex-shrink: 0; margin-top: 2px; }
+    .stats { background: #f9fafb; }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
+    .stat { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 1.5rem; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,.04); }
+    .stat.large { padding: 2rem; }
+    .stat strong { display: block; font-size: 2rem; color: #15803d; margin-bottom: .4rem; }
+    .stat span { color: #6b7280; font-size: .92rem; }
+    footer { background: #111827; color: #fff; padding: 2rem 0 1.5rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .footer-inner a { color: #86efac; }
+    @media (max-width: 900px) { .about-grid, .stats-grid { grid-template-columns: 1fr; } .nav-links { display: none; } }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <strong>Maharashtra Cricket Academy</strong>
+      <div class="nav-links">
+        <a href="Index.html">Home</a>
+        <a href="Training.html">Training</a>
+        <a href="Matches.html">Matches</a>
+        <a href="About.html" class="active">About Us</a>
+        <a href="Testimonials.html">Testimonials</a>
+        <a href="Contact.html" class="nav-cta">Contact</a>
+      </div>
+    </div>
+  </nav>
+  <header class="hero">
+    <h1>About Maharashtra Cricket Academy</h1>
+    <p>We develop cricket talent through coaching, tournaments, and a strong community network built around the game.</p>
+  </header>
+  <section>
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Mission</h2>
+        <div class="divider"></div>
+        <p>To create a pathway where young cricketers can learn, compete, and grow with the right support at every level.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <h3>Building cricket from the ground up</h3>
+          <p>Maharashtra Cricket Academy focuses on structured training, match experience, and personal development. Our programs are designed for beginners, emerging players, and advanced athletes who want consistent improvement.</p>
+          <div class="points">
+            <div class="point"><i class="fas fa-shield-halved"></i><div><h4>Professional coaching</h4><p>Experienced trainers work on batting, bowling, fielding, and match awareness.</p></div></div>
+            <div class="point"><i class="fas fa-users"></i><div><h4>Community first</h4><p>We build a cricket culture that supports players, families, and local clubs.</p></div></div>
+            <div class="point"><i class="fas fa-calendar-days"></i><div><h4>Year-round events</h4><p>Leagues, camps, and competitive fixtures keep players active through the season.</p></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="stat large"><strong>15+</strong><span>Years of cricket development and coaching experience</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="stats">
+    <div class="container">
+      <div class="section-title">
+        <h2>What We Focus On</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="stats-grid">
+        <div class="stat"><strong>01</strong><span>Player development pathways</span></div>
+        <div class="stat"><strong>02</strong><span>Match-ready training plans</span></div>
+        <div class="stat"><strong>03</strong><span>Competitive opportunities</span></div>
+        <div class="stat"><strong>04</strong><span>Supportive cricket community</span></div>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="container footer-inner"><div>© 2026 Maharashtra Cricket Academy</div><div><a href="Index.html">Back to Home</a></div></div>
+  </footer>
+</body>
+</html>

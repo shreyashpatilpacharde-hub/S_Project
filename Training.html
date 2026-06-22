@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Training | Maharashtra Cricket Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; background: #f8faf8; color: #111827; }
+    a { text-decoration: none; color: inherit; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+    nav { position: sticky; top: 0; background: rgba(255,255,255,.98); box-shadow: 0 1px 12px rgba(21,128,61,0.08); z-index: 100; }
+    .nav-inner { height: 68px; display: flex; align-items: center; justify-content: space-between; }
+    .nav-links { display: flex; gap: 4px; flex-wrap: wrap; }
+    .nav-links a { padding: 8px 16px; border-radius: 8px; color: #374151; font-size: .875rem; font-weight: 500; }
+    .nav-links a:hover, .nav-links a.active { color: #15803d; background: #f0fdf4; }
+    .nav-cta { padding: 10px 22px; border-radius: 999px; background: #15803d; color: #fff; font-size: .875rem; font-weight: 600; }
+    .hero { padding: 5rem 1.5rem 4rem; background: linear-gradient(rgba(0,0,0,.7), rgba(5,46,22,.6)), url('https://images.unsplash.com/photo-1750716413756-b66624b64ce4?w=1600&h=900&fit=crop&auto=format') center/cover no-repeat; color: #fff; text-align: center; }
+    .hero h1 { font-family: 'Oswald', sans-serif; font-size: clamp(2.5rem, 6vw, 4.5rem); margin-bottom: 1rem; }
+    .hero p { max-width: 760px; margin: 0 auto; line-height: 1.7; color: rgba(229,231,235,.95); }
+    section { padding: 5rem 0; }
+    .section-title { text-align: center; margin-bottom: 3rem; }
+    .section-title h2 { font-family: 'Oswald', sans-serif; font-size: clamp(2rem, 4vw, 3rem); margin-bottom: .75rem; }
+    .divider { width: 80px; height: 4px; background: #15803d; margin: 0 auto 1rem; border-radius: 2px; }
+    .programs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .card { border-radius: 24px; overflow: hidden; background: #fff; box-shadow: 0 4px 20px rgba(0,0,0,.07); }
+    .head { padding: 1.75rem; color: #fff; background: linear-gradient(135deg, #16a34a, #14532d); }
+    .head.alt { background: linear-gradient(135deg, #059669, #14532d); }
+    .head.alt2 { background: linear-gradient(135deg, #0d9488, #166534); }
+    .head h3 { font-family: 'Oswald', sans-serif; font-size: 1.5rem; }
+    .head p { margin-top: .5rem; color: rgba(255,255,255,.82); font-size: .9rem; line-height: 1.6; }
+    .body { padding: 1.5rem 1.75rem 1.75rem; }
+    .body ul { list-style: none; display: grid; gap: .65rem; color: #374151; }
+    .body li i { color: #22c55e; margin-right: .5rem; }
+    footer { background: #052e16; color: #fff; padding: 2rem 0 1.5rem; margin-top: 2rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .footer-inner a { color: #86efac; }
+    @media (max-width: 1024px) { .programs-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 768px) { .nav-links { display: none; } }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <strong>Maharashtra Cricket Academy</strong>
+      <div class="nav-links">
+        <a href="Index.html">Home</a>
+        <a href="Training.html" class="active">Training</a>
+        <a href="Matches.html">Matches</a>
+        <a href="About.html">About Us</a>
+        <a href="Testimonials.html">Testimonials</a>
+        <a href="Contact.html" class="nav-cta">Contact</a>
+      </div>
+    </div>
+  </nav>
+  <header class="hero">
+    <h1>Training Programs</h1>
+    <p>Dedicated coaching tracks for younger players, advanced performers, and adults who want structured cricket development.</p>
+  </header>
+  <section>
+    <div class="container">
+      <div class="section-title">
+        <h2>Programs</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="programs-grid">
+        <article class="card">
+          <div class="head"><h3>Junior Academy</h3><p>Ages 8–14</p></div>
+          <div class="body"><ul><li><i class="fas fa-circle-check"></i>Batting and bowling basics</li><li><i class="fas fa-circle-check"></i>Fielding drills</li><li><i class="fas fa-circle-check"></i>Fitness and team play</li></ul></div>
+        </article>
+        <article class="card">
+          <div class="head alt"><h3>Elite Program</h3><p>Ages 15–22</p></div>
+          <div class="body"><ul><li><i class="fas fa-circle-check"></i>Video analysis</li><li><i class="fas fa-circle-check"></i>Mental conditioning</li><li><i class="fas fa-circle-check"></i>Match simulations</li></ul></div>
+        </article>
+        <article class="card">
+          <div class="head alt2"><h3>Weekend Warriors</h3><p>Ages 18+</p></div>
+          <div class="body"><ul><li><i class="fas fa-circle-check"></i>Flexible weekend schedule</li><li><i class="fas fa-circle-check"></i>Net practice sessions</li><li><i class="fas fa-circle-check"></i>Friendly fixtures</li></ul></div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="container footer-inner"><div>© 2026 Maharashtra Cricket Academy</div><div><a href="Index.html">Back to Home</a></div></div>
+  </footer>
+</body>
+</html>
